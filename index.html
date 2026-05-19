@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arista Lift</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="hero-section">
+        <!-- Navigation -->
+        <header class="navbar">
+            <div class="navbar-shimmer"></div>
+            <div class="logo">
+                <a href="#"><img src="new logo 2.png" alt="Arista Lift Logo"></a>
+            </div>
+            
+            <nav class="nav-links">
+                <button class="mobile-close-btn"><i class="ph ph-x"></i></button>
+                <a href="#" class="active">HOME</a>
+                <a href="#about">ABOUT US</a>
+                
+                <div class="dropdown-container">
+                    <a href="#products" class="dropdown-toggle">PRODUCTS <i class="ph ph-caret-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="#">Passenger Elevators</a>
+                        <a href="#">Home Lifts</a>
+                        <a href="#">Capsule Elevators</a>
+                        <a href="#">Hospital Elevators</a>
+                        <a href="#">Freight Elevators</a>
+                        <a href="#">Hydraulic Lifts</a>
+                    </div>
+                </div>
+                
+                <div class="dropdown-container">
+                    <a href="#services" class="dropdown-toggle">SERVICES <i class="ph ph-caret-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="#">Elevator Installation</a>
+                        <a href="#">Elevator Maintenance</a>
+                        <a href="#">Modernization</a>
+                        <a href="#">AMC Services</a>
+                    </div>
+                </div>
+                
+                <a href="#showcase">PROJECTS</a>
+                <a href="#footer">CONTACT</a>
+            </nav>
+            
+            <div class="nav-right">
+                <a href="#contact" class="call-btn">
+                    [ Get Free Quote ]
+                </a>
+                
+                <!-- Mobile only icons -->
+                <a href="tel:+917906755171" class="mobile-icon-btn mobile-phone-btn">
+                    <i class="ph ph-phone"></i>
+                </a>
+                <button class="mobile-icon-btn hamburger-btn">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="hero-content">
+            <!-- Cinematic Background Effects -->
+            <div class="hero-particles" id="particles-js"></div>
+            <div class="hero-glow"></div>
+
+            <!-- Desktop Pagination -->
+            <div class="hero-pagination">
+                <span class="active">01</span>
+                <div class="line"></div>
+                <span>02</span>
+                <span>03</span>
+            </div>
+
+            <!-- Left Content Area -->
+            <div class="hero-text-area">
+                <h4 class="subtitle">SMARTER. SAFER. HIGHER.</h4>
+                <h1 class="main-title">
+                    Elevating<br>
+                    Modern<br>
+                    <span class="highlight">Living.</span>
+                </h1>
+                <p class="description">
+                    Arista Lift delivers advanced, reliable and stylish elevator solutions for every space and every need.
+                </p>
+
+                <div class="features">
+                    <div class="feature-item">
+                        <div class="icon-box">
+                            <i class="ph ph-shield-check"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h5>Maximum Safety</h5>
+                            <p>International safety standards</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon-box">
+                            <i class="ph ph-gear"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h5>Smart Technology</h5>
+                            <p>Intelligent control for smooth operations</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="icon-box">
+                            <i class="ph ph-headset"></i>
+                        </div>
+                        <div class="feature-text">
+                            <h5>24/7 Support</h5>
+                            <p>Always here, whenever you need</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary">
+                        <span>GET A FREE QUOTE</span>
+                        <i class="ph ph-arrow-right"></i>
+                    </a>
+                    <a href="#" class="btn btn-outline">
+                        <i class="ph-fill ph-play-circle"></i>
+                        <span>WATCH VIDEO</span>
+                    </a>
+                </div>
+                
+                <!-- Mobile Only Paginator (Dots) -->
+                <div class="mobile-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+            
+            <!-- Empty spacer for desktop layout to push text left -->
+            <div class="hero-spacer"></div>
+        </main>
+
+        <!-- Bottom Stats Bar -->
+        <div class="stats-bar-container">
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <i class="ph ph-buildings"></i>
+                    <div class="stat-text">
+                        <h2>10+</h2>
+                        <p>Years of Excellence</p>
+                    </div>
+                </div>
+                <div class="stat-item divider">
+                    <i class="ph ph-elevator"></i>
+                    <div class="stat-text">
+                        <h2>500+</h2>
+                        <p>Successful Installations</p>
+                    </div>
+                </div>
+                <div class="stat-item divider">
+                    <i class="ph ph-medal"></i>
+                    <div class="stat-text">
+                        <h2>ISO</h2>
+                        <p>Certified Company</p>
+                    </div>
+                </div>
+                <div class="stat-item divider">
+                    <i class="ph ph-headset"></i>
+                    <div class="stat-text">
+                        <h2>24/7</h2>
+                        <p>Service Support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text-content">
+                    <h4 class="section-subtitle">ABOUT ARISTA LIFT</h4>
+                    <h2 class="section-title">Engineered for Modern Vertical Living</h2>
+                    <p class="section-desc">At <strong>Arista Lift</strong>, we combine advanced engineering, elegant design, and intelligent mobility solutions to redefine how people move within modern spaces. From residential elevators to commercial lift systems, our solutions are designed for performance, safety, and long-term reliability.</p>
+                    
+                    <div class="specializations">
+                        <p class="spec-title">We specialize in:</p>
+                        <ul class="spec-list">
+                            <li><i class="ph-fill ph-check-circle"></i> Passenger Elevators</li>
+                            <li><i class="ph-fill ph-check-circle"></i> Home Lifts</li>
+                            <li><i class="ph-fill ph-check-circle"></i> Capsule Elevators</li>
+                            <li><i class="ph-fill ph-check-circle"></i> Hospital Lifts</li>
+                            <li><i class="ph-fill ph-check-circle"></i> Hydraulic Lifts</li>
+                            <li><i class="ph-fill ph-check-circle"></i> Freight Elevators</li>
+                            <li><i class="ph-fill ph-check-circle"></i> Elevator Modernization</li>
+                            <li><i class="ph-fill ph-check-circle"></i> AMC & Maintenance Services</li>
+                        </ul>
+                    </div>
+                    <p class="section-desc">With a commitment to innovation and international safety standards, Arista Lift delivers premium vertical transportation systems tailored for homes, hotels, hospitals, malls, and commercial buildings.</p>
+                    <div class="cta-buttons section-cta mt-40">
+                        <a href="#" class="btn btn-primary">
+                            <span>Explore Products</span>
+                            <i class="ph ph-arrow-right"></i>
+                        </a>
+                        <a href="#" class="btn btn-outline">
+                            <span>Request Site Visit</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Optional placeholder for a future image in the about section -->
+                <div class="about-image-placeholder" style="background: none; border: none; padding: 0;">
+                    <img src="about image.png" alt="About Arista Lift" style="width: 100%; height: 100%; object-fit: cover; border-radius: 16px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIGNATURE VISUAL SECTION -->
+    <section class="signature-section" id="future">
+        <div class="signature-bg">
+            <div class="skyscraper-lines"></div>
+            <div class="lift-shaft">
+                <div class="lift-cab"></div>
+            </div>
+            <div class="floating-particles"></div>
+        </div>
+        <div class="container signature-content">
+            <h4 class="section-subtitle glow-text">THE FUTURE OF VERTICAL MOBILITY</h4>
+            <h2 class="signature-title">Redefining Space & Motion.</h2>
+            <div class="signature-stats">
+                <div class="sig-stat">
+                    <span class="sig-number">2.5s</span>
+                    <span class="sig-label">Response Time</span>
+                </div>
+                <div class="sig-stat">
+                    <span class="sig-number">0.1g</span>
+                    <span class="sig-label">Ultra Smooth Ride</span>
+                </div>
+                <div class="sig-stat">
+                    <span class="sig-number">Eco</span>
+                    <span class="sig-label">Smart Energy</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="section why-choose-us" id="why-choose-us">
+        <div class="container">
+            <div class="section-header center">
+                <h4 class="section-subtitle">WHY CHOOSE US</h4>
+                <h2 class="section-title">Why Builders & Architects Choose Arista Lift</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="card-icon"><i class="ph ph-cpu"></i></div>
+                    <h3>01 — Smart Engineering</h3>
+                    <p>Precision-designed elevator systems with smooth, intelligent performance.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon"><i class="ph ph-sketch-logo"></i></div>
+                    <h3>02 — Premium Design</h3>
+                    <p>Luxury cabin aesthetics crafted for modern architecture.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon"><i class="ph ph-shield-check"></i></div>
+                    <h3>03 — Maximum Safety</h3>
+                    <p>Built with advanced safety mechanisms and international standards.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon"><i class="ph ph-leaf"></i></div>
+                    <h3>04 — Energy Efficient</h3>
+                    <p>Optimized systems for lower power consumption and sustainability.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon"><i class="ph ph-headset"></i></div>
+                    <h3>05 — 24/7 Support</h3>
+                    <p>Fast maintenance response and dedicated technical assistance.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="card-icon"><i class="ph ph-wrench"></i></div>
+                    <h3>06 — Customized Solutions</h3>
+                    <p>Tailored lift systems for every building type and project scale.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT SHOWCASE -->
+    <section class="section products-section" id="products">
+        <div class="container">
+            <div class="section-header">
+                <h4 class="section-subtitle">PRODUCT SHOWCASE</h4>
+                <h2 class="section-title">Our Elevator Solutions</h2>
+            </div>
+            <div class="products-grid">
+                <div class="product-card image-card">
+                    <div class="product-image" style="background-image: url('PRODUCT SHOWCASE images/passenger elevator.png');">
+                        <!-- Image Placeholder -->
+                    </div>
+                    <div class="product-content">
+                        <h3>Passenger Elevators</h3>
+                        <p>Smart high-performance elevators for residential and commercial spaces.</p>
+                        <a href="#" class="explore-btn">Explore Product <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="product-card image-card">
+                    <div class="product-image" style="background-image: url('PRODUCT SHOWCASE images/home elevator.png');">
+                        <!-- Image Placeholder -->
+                    </div>
+                    <div class="product-content">
+                        <h3>Home Lifts</h3>
+                        <p>Elegant home elevators designed for comfort, luxury, and accessibility.</p>
+                        <a href="#" class="explore-btn">Explore Product <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="product-card image-card">
+                    <div class="product-image" style="background-image: url('PRODUCT SHOWCASE images/capsule elevator.png');">
+                        <!-- Image Placeholder -->
+                    </div>
+                    <div class="product-content">
+                        <h3>Capsule Elevators</h3>
+                        <p>Panoramic glass elevators that enhance architectural aesthetics.</p>
+                        <a href="#" class="explore-btn">Explore Product <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="product-card image-card">
+                    <div class="product-image" style="background-image: url('PRODUCT SHOWCASE images/hospital elevator.png');">
+                        <!-- Image Placeholder -->
+                    </div>
+                    <div class="product-content">
+                        <h3>Hospital Elevators</h3>
+                        <p>Smooth and spacious lift systems engineered for patient transport.</p>
+                        <a href="#" class="explore-btn">Explore Product <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="product-card image-card">
+                    <div class="product-image" style="background-image: url('PRODUCT SHOWCASE images/fright elevator.png');">
+                        <!-- Image Placeholder -->
+                    </div>
+                    <div class="product-content">
+                        <h3>Freight Elevators</h3>
+                        <p>Heavy-duty lifts built for industrial and commercial applications.</p>
+                        <a href="#" class="explore-btn">Explore Product <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="product-card image-card">
+                    <div class="product-image" style="background-image: url('PRODUCT SHOWCASE images/hydralic lifts.png');">
+                        <!-- Image Placeholder -->
+                    </div>
+                    <div class="product-content">
+                        <h3>Hydraulic Lifts</h3>
+                        <p>Space-efficient vertical mobility systems with smooth operation.</p>
+                        <a href="#" class="explore-btn">Explore Product <i class="ph ph-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE ELEVATOR TYPES -->
+    <section class="section tabs-section" id="types">
+        <div class="container">
+            <div class="section-header center">
+                <h4 class="section-subtitle glow-text">ELEVATOR TYPES</h4>
+                <h2 class="section-title">Designed For Every Space</h2>
+            </div>
+            
+            <div class="tabs-container">
+                <div class="tabs-nav">
+                    <button class="tab-btn active" data-target="residential">Residential</button>
+                    <button class="tab-btn" data-target="commercial">Commercial</button>
+                    <button class="tab-btn" data-target="hospital">Hospital</button>
+                    <button class="tab-btn" data-target="villa">Villa</button>
+                </div>
+                
+                <div class="tabs-content">
+                    <div class="tab-pane active" id="residential">
+                        <div class="tab-image-placeholder" style="background: url('ELEVATOR TYPES images/residential elevbators.png') center/cover no-repeat;">
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="commercial">
+                        <div class="tab-image-placeholder" style="background: url('ELEVATOR TYPES images/commercial elevator.png') center/cover no-repeat;">
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="hospital">
+                        <div class="tab-image-placeholder" style="background: url('ELEVATOR TYPES images/hospital elevator.png') center/cover no-repeat;">
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="villa">
+                        <div class="tab-image-placeholder" style="background: url('ELEVATOR TYPES images/villa elevator.png') center/cover no-repeat;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS TIMELINE -->
+    <section class="section timeline-section" id="process">
+        <div class="container">
+            <div class="section-header center">
+                <h4 class="section-subtitle glow-text">OUR PROCESS</h4>
+                <h2 class="section-title">Seamless Experience</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="tl-icon"><i class="ph ph-chat-circle-dots"></i></div>
+                    <div class="tl-content">
+                        <h3>Consultation</h3>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="tl-icon"><i class="ph ph-magnifying-glass"></i></div>
+                    <div class="tl-content">
+                        <h3>Site Inspection</h3>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="tl-icon"><i class="ph ph-wrench"></i></div>
+                    <div class="tl-content">
+                        <h3>Manufacturing</h3>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="tl-icon"><i class="ph ph-hard-hat"></i></div>
+                    <div class="tl-content">
+                        <h3>Installation</h3>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="tl-icon"><i class="ph ph-headset"></i></div>
+                    <div class="tl-content">
+                        <h3>Maintenance</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED INSTALLATIONS -->
+    <section class="section showcase-section" id="showcase">
+        <div class="container">
+            <div class="section-header">
+                <h4 class="section-subtitle glow-text">REAL PROJECTS</h4>
+                <h2 class="section-title">Featured Installations</h2>
+            </div>
+            <div class="showcase-grid">
+                <div class="showcase-item">
+                    <div class="showcase-image" style="background-image: url('Featured Installations images/luxury mall.png');"></div>
+                    <div class="showcase-info">
+                        <h3>Luxury Mall</h3>
+                        <p>Panoramic Capsule Elevators</p>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <div class="showcase-image" style="background-image: url('Featured Installations images/luxury hotel.png');"></div>
+                    <div class="showcase-info">
+                        <h3>Grand Hotel</h3>
+                        <p>High-Speed Passenger Lifts</p>
+                    </div>
+                </div>
+                <div class="showcase-item">
+                    <div class="showcase-image" style="background-image: url('Featured Installations images/villa elevator.png');"></div>
+                    <div class="showcase-info">
+                        <h3>Premium Villa</h3>
+                        <p>Custom Home Elevator</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS / TRUST -->
+    <section class="section stats-section" id="stats">
+        <div class="container">
+            <div class="section-header center">
+                <h4 class="section-subtitle">STATS / TRUST</h4>
+                <h2 class="section-title">Trusted Across Modern Infrastructure</h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-box glass-card">
+                    <h2 class="counter">500+</h2>
+                    <p>Successful Installations</p>
+                </div>
+                <div class="stat-box glass-card">
+                    <h2 class="counter">350+</h2>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-box glass-card">
+                    <h2 class="counter">10+</h2>
+                    <p>Years of Experience</p>
+                </div>
+                <div class="stat-box glass-card">
+                    <h2 class="counter">50+</h2>
+                    <p>Technical Experts</p>
+                </div>
+                <div class="stat-box glass-card">
+                    <h2 class="counter">24/7</h2>
+                    <p>Service Availability</p>
+                </div>
+                <div class="stat-box glass-card">
+                    <h2 class="counter">98%</h2>
+                    <p>Customer Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODERNIZATION -->
+    <section class="section modernization-section" id="modernization">
+        <div class="container">
+            <div class="modernization-banner">
+                <div class="mod-content">
+                    <h4 class="section-subtitle">MODERNIZATION</h4>
+                    <h2 class="section-title">Upgrade Your Existing Elevator Systems</h2>
+                    <p class="section-desc">Modernize outdated elevators with:</p>
+                    <ul class="mod-list">
+                        <li><i class="ph-fill ph-check-circle"></i> advanced safety upgrades</li>
+                        <li><i class="ph-fill ph-check-circle"></i> modern cabin interiors</li>
+                        <li><i class="ph-fill ph-check-circle"></i> smart controls</li>
+                        <li><i class="ph-fill ph-check-circle"></i> energy-efficient systems</li>
+                        <li><i class="ph-fill ph-check-circle"></i> touchless technology</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary mt-40">
+                        <span>Upgrade Your Elevator</span>
+                        <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+                <div class="mod-image">
+                    <div class="mod-graphic">
+                        <i class="ph ph-arrow-circle-up"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INDUSTRIES WE SERVE -->
+    <section class="section industries-section" id="industries">
+        <div class="container">
+            <div class="section-header center">
+                <h4 class="section-subtitle">INDUSTRIES WE SERVE</h4>
+                <h2 class="section-title">Elevator Solutions for Every Space</h2>
+            </div>
+            <div class="industries-grid">
+                <div class="industry-card">
+                    <i class="ph ph-house"></i>
+                    <h3>Residential Buildings</h3>
+                    <p>Elegant and compact lift systems for apartments and villas.</p>
+                </div>
+                <div class="industry-card">
+                    <i class="ph ph-buildings"></i>
+                    <h3>Commercial Towers</h3>
+                    <p>High-speed elevators for offices and corporate spaces.</p>
+                </div>
+                <div class="industry-card">
+                    <i class="ph ph-martini"></i>
+                    <h3>Hotels & Hospitality</h3>
+                    <p>Luxury elevators designed for premium guest experiences.</p>
+                </div>
+                <div class="industry-card">
+                    <i class="ph ph-first-aid"></i>
+                    <h3>Hospitals</h3>
+                    <p>Safe and efficient vertical transport for healthcare facilities.</p>
+                </div>
+                <div class="industry-card">
+                    <i class="ph ph-shopping-bag"></i>
+                    <h3>Shopping Malls</h3>
+                    <p>Heavy-traffic elevator systems with modern aesthetics.</p>
+                </div>
+                <div class="industry-card">
+                    <i class="ph ph-factory"></i>
+                    <h3>Industrial Facilities</h3>
+                    <p>Robust freight elevators engineered for durability.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SAFETY -->
+    <section class="section safety-section" id="safety">
+        <div class="container">
+            <div class="section-header center">
+                <h4 class="section-subtitle">SAFETY</h4>
+                <h2 class="section-title">Safety is Built Into Every Floor</h2>
+                <p class="section-desc text-center">At Arista Lift, safety is not an option — it is the foundation of every system we build.</p>
+            </div>
+            <div class="safety-features">
+                <div class="s-feature"><i class="ph ph-battery-warning"></i> Emergency Rescue Device</div>
+                <div class="s-feature"><i class="ph ph-sensor"></i> Auto Door Sensors</div>
+                <div class="s-feature"><i class="ph ph-scales"></i> Overload Protection</div>
+                <div class="s-feature"><i class="ph ph-lightning"></i> Power Backup Integration</div>
+                <div class="s-feature"><i class="ph ph-fire"></i> Fire Emergency Recall</div>
+                <div class="s-feature"><i class="ph ph-sneaker"></i> Anti-Skid Flooring</div>
+                <div class="s-feature"><i class="ph ph-stop"></i> Intelligent Braking Systems</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header center">
+                <h4 class="section-subtitle">TESTIMONIALS</h4>
+                <h2 class="section-title">What Our Clients Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                    <p>“Arista Lift delivered exceptional quality and smooth installation for our residential project. Highly professional team.”</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                    <p>“The modern cabin finish and silent performance exceeded our expectations.”</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                    <p>“Reliable maintenance support and excellent service response.”</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-section" id="faq">
+        <div class="container">
+            <div class="section-header center">
+                <h4 class="section-subtitle">FAQ</h4>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What types of lifts do you provide?</span>
+                        <i class="ph ph-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We provide passenger lifts, home lifts, capsule elevators, hospital lifts, hydraulic lifts, and freight elevators.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you provide installation services?</span>
+                        <i class="ph ph-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we offer complete elevator installation, testing, and commissioning services.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you offer maintenance contracts?</span>
+                        <i class="ph ph-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, we provide annual maintenance contracts (AMC) and 24/7 support services.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can you customize elevator interiors?</span>
+                        <i class="ph ph-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. We provide customized cabin finishes, lighting, flooring, and control panels.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Which areas do you serve?</span>
+                        <i class="ph ph-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We provide elevator solutions across residential, commercial, hospitality, and industrial sectors.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="section final-cta-section" id="final-cta">
+        <div class="container center">
+            <h2 class="section-title">Ready to Elevate Your Space?</h2>
+            <p class="section-desc text-center">Experience premium elevator solutions engineered for safety, innovation, and performance.</p>
+            <div class="cta-buttons center-btns mt-40">
+                <a href="#" class="btn btn-primary">Get Free Quote</a>
+                <a href="tel:+917906755171" class="btn btn-outline">Call Now</a>
+                <a href="https://wa.me/917906755171" class="btn btn-outline" target="_blank" rel="noopener noreferrer"><i class="ph ph-whatsapp-logo"></i> WhatsApp Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FLOATING WHATSAPP CTA -->
+    <a href="https://wa.me/917906755171" class="floating-wa" target="_blank" rel="noopener noreferrer">
+        <i class="ph ph-whatsapp-logo"></i>
+        <span class="wa-text">Chat with us</span>
+    </a>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <a href="#"><img src="new logo 2.png" alt="Arista Lift Logo" class="footer-logo"></a>
+                    <p class="brand-tagline">Smart Vertical Mobility Solutions</p>
+                </div>
+                <div class="footer-col">
+                    <h4>QUICK LINKS</h4>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>SERVICES</h4>
+                    <ul>
+                        <li><a href="#">Elevator Installation</a></li>
+                        <li><a href="#">Elevator Maintenance</a></li>
+                        <li><a href="#">Modernization</a></li>
+                        <li><a href="#">AMC Services</a></li>
+                        <li><a href="#">Safety Inspection</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>CONTACT</h4>
+                    <ul class="contact-info">
+                        <li><i class="ph ph-phone"></i> +91 79067 55171</li>
+                        <li><i class="ph ph-envelope"></i> <a href="mailto:info@aristalift.com">info@aristalift.com</a></li>
+                        <li><i class="ph ph-map-pin"></i> India</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Arista Lift. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Mobile Menu Logic
+            const hamburgerBtn = document.querySelector('.hamburger-btn');
+            const closeBtn = document.querySelector('.mobile-close-btn');
+            const navLinks = document.querySelector('.nav-links');
+            
+            const closeMenu = () => {
+                navLinks.classList.remove('active-mobile');
+                const icon = hamburgerBtn.querySelector('i');
+                icon.classList.remove('ph-x');
+                icon.classList.add('ph-list');
+                document.body.style.overflow = '';
+            };
+
+            const openMenu = () => {
+                navLinks.classList.add('active-mobile');
+                const icon = hamburgerBtn.querySelector('i');
+                icon.classList.remove('ph-list');
+                icon.classList.add('ph-x');
+                document.body.style.overflow = 'hidden';
+            };
+
+            if(hamburgerBtn && navLinks) {
+                hamburgerBtn.addEventListener('click', () => {
+                    if (navLinks.classList.contains('active-mobile')) {
+                        closeMenu();
+                    } else {
+                        openMenu();
+                    }
+                });
+            }
+
+            if (closeBtn) {
+                closeBtn.addEventListener('click', closeMenu);
+            }
+            
+            // Close menu when clicking a link (but not on dropdown toggles if we want them to expand)
+            const mobileLinks = navLinks.querySelectorAll('a:not(.dropdown-toggle)');
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (navLinks.classList.contains('active-mobile')) {
+                        closeMenu();
+                    }
+                });
+            });
+
+            // Mobile Dropdown Toggle
+            const dropdownToggles = document.querySelectorAll('.dropdown-toggle');
+            dropdownToggles.forEach(toggle => {
+                toggle.addEventListener('click', (e) => {
+                    if (window.innerWidth <= 767) {
+                        e.preventDefault();
+                        const menu = toggle.nextElementSibling;
+                        menu.classList.toggle('active-mobile-dropdown');
+                        
+                        // Rotate caret
+                        const icon = toggle.querySelector('i');
+                        if (menu.classList.contains('active-mobile-dropdown')) {
+                            icon.style.transform = 'rotate(180deg)';
+                        } else {
+                            icon.style.transform = 'rotate(0deg)';
+                        }
+                    }
+                });
+            });
+
+            // Tab Logic
+            const tabBtns = document.querySelectorAll('.tab-btn');
+            const tabPanes = document.querySelectorAll('.tab-pane');
+            
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    tabBtns.forEach(b => b.classList.remove('active'));
+                    tabPanes.forEach(p => p.classList.remove('active'));
+                    
+                    btn.classList.add('active');
+                    const targetId = btn.getAttribute('data-target');
+                    document.getElementById(targetId).classList.add('active');
+                });
+            });
+
+            // FAQ Accordion Logic
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                question.addEventListener('click', () => {
+                    const isActive = item.classList.contains('active');
+                    
+                    // close all others
+                    faqItems.forEach(faq => {
+                        faq.classList.remove('active');
+                        faq.querySelector('.faq-answer').style.maxHeight = null;
+                    });
+
+                    if (!isActive) {
+                        item.classList.add('active');
+                        const answer = item.querySelector('.faq-answer');
+                        answer.style.maxHeight = answer.scrollHeight + "px";
+                    }
+                });
+            });
+
+            // Animated Counters
+            const counters = document.querySelectorAll('.counter');
+            const animateCounters = () => {
+                counters.forEach(counter => {
+                    const updateCount = () => {
+                        const target = +counter.innerText.replace(/[^0-9]/g, '');
+                        const count = +counter.getAttribute('data-count') || 0;
+                        const inc = target / 50; // speed
+
+                        if (count < target) {
+                            counter.setAttribute('data-count', Math.ceil(count + inc));
+                            counter.innerText = Math.ceil(count + inc) + (counter.innerText.includes('+') ? '+' : (counter.innerText.includes('%') ? '%' : ''));
+                            setTimeout(updateCount, 40);
+                        } else {
+                            counter.innerText = target + (counter.innerText.includes('+') ? '+' : (counter.innerText.includes('%') ? '%' : ''));
+                        }
+                    };
+                    updateCount();
+                });
+            };
+
+            // GSAP Animations
+            if (typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined') {
+                gsap.registerPlugin(ScrollTrigger);
+
+                // Navbar blur on scroll
+                window.addEventListener('scroll', () => {
+                    const nav = document.querySelector('.navbar');
+                    if (window.scrollY > 50) {
+                        nav.style.background = 'rgba(5, 8, 22, 0.9)';
+                        nav.style.borderBottom = '1px solid rgba(0, 123, 255, 0.2)';
+                    } else {
+                        nav.style.background = 'rgba(5, 8, 22, 0.6)';
+                        nav.style.borderBottom = '1px solid rgba(255, 255, 255, 0.05)';
+                    }
+                });
+
+                // Fade up sections
+                gsap.utils.toArray('.section').forEach(section => {
+                    gsap.from(section, {
+                        scrollTrigger: {
+                            trigger: section,
+                            start: 'top 85%',
+                        },
+                        y: 50,
+                        opacity: 0,
+                        duration: 1,
+                        ease: 'power3.out'
+                    });
+                });
+
+                // Animate counters on scroll
+                ScrollTrigger.create({
+                    trigger: '.stats-section',
+                    start: 'top 80%',
+                    onEnter: animateCounters,
+                    once: true
+                });
+
+                // Parallax Hero
+                gsap.to('.hero-content', {
+                    scrollTrigger: {
+                        trigger: '.hero-section',
+                        start: 'top top',
+                        end: 'bottom top',
+                        scrub: true
+                    },
+                    y: 150,
+                    opacity: 0
+                });
+            }
+
+            // Simple Hero Particles System
+            const particlesContainer = document.getElementById('particles-js');
+            if (particlesContainer) {
+                const particleCount = 40;
+                for (let i = 0; i < particleCount; i++) {
+                    const particle = document.createElement('div');
+                    particle.style.position = 'absolute';
+                    particle.style.width = Math.random() * 4 + 'px';
+                    particle.style.height = particle.style.width;
+                    particle.style.background = Math.random() > 0.5 ? 'var(--primary-blue)' : 'var(--text-white)';
+                    particle.style.borderRadius = '50%';
+                    particle.style.opacity = Math.random() * 0.5 + 0.1;
+                    particle.style.left = Math.random() * 100 + '%';
+                    particle.style.top = Math.random() * 100 + '%';
+                    
+                    // random animation
+                    particle.animate([
+                        { transform: 'translateY(0) scale(1)', opacity: particle.style.opacity },
+                        { transform: `translateY(-${Math.random() * 100 + 50}px) scale(0)`, opacity: 0 }
+                    ], {
+                        duration: Math.random() * 5000 + 3000,
+                        iterations: Infinity,
+                        easing: 'ease-in-out',
+                        delay: Math.random() * 5000
+                    });
+
+                    particlesContainer.appendChild(particle);
+                }
+            }
+        });
+    </script>
+</body>
+</html>
